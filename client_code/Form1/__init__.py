@@ -8,11 +8,7 @@ class Form1(Form1Template):
 
     # Any code you write here will run before the form opens.
 
-  def geolocator_1_update_location(self, **event_args):
-    """This method is called when the user's location is updated"""
-    pass
-
-def geolocator_1_update_location(self, lat, lng, **event_args):
+  def geolocator_1_update_location(self, lat, lng, **event_args):
     # This method is called when the user's location is updated
     # now = datetime.now(timezone.utc)
     # now = datetime.datetime.now()
