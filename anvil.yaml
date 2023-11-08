@@ -4,9 +4,9 @@ name: Custom HTML 1
 startup_form: Form1
 runtime_options: {version: 2, client_version: '3', server_version: python3-full, server_spec: null}
 dependencies:
-- dep_id: dep_rrx533xzrr53rk
+- dep_id: dep_ckm35qrirgwc2
   version: {dev: false}
-  resolution_hints: {app_id: HU2CTQVQ3N6UCCRR, name: Clone of Geolocator, package_name: Geolocator}
+  resolution_hints: {app_id: NQAXDLKK4KEHFWAG, name: Clone of Geolocator (2), package_name: Geolocator}
 services:
 - source: /runtime/services/tables.yml
   client_config: {}
