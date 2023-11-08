@@ -1,3 +1,16 @@
 container: {type: ColumnPanel}
-components: []
+components:
+- name: geolocator_1
+  properties: {}
+  type: form:dep_ckm35qrirgwc2:Geolocator
+  layout_properties: {grid_position: 'XLPEVB,BFSVLB'}
+  event_bindings: {update_location: geolocator_1_update_location}
+- name: lat
+  properties: {}
+  type: Label
+  layout_properties: {grid_position: 'JBXTKZ,KLNBLG'}
+- name: lng
+  properties: {}
+  type: Label
+  layout_properties: {grid_position: 'FCMEML,VHCZWA'}
 is_package: true
